@@ -1,0 +1,203 @@
+﻿docker : time="2026-01-29T23:08:08+08:00" level=warning msg="D:\\Projects\\proj_management\\project_management_backend\\docker-compose.yml: the attribute 
+`version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+At line:1 char:1
++ docker compose logs app 2>&1 | Out-File -FilePath "app_logs.txt" -Enc ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (time="2026-01-2...tial confusion":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+project_management_api  | 
+project_management_api  |   .   ____          _            __ _ _
+project_management_api  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+project_management_api  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+project_management_api  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+project_management_api  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+project_management_api  |  =========|_|==============|___/=/_/_/_/
+project_management_api  |  :: Spring Boot ::                (v3.2.1)
+project_management_api  | 
+project_management_api  | 2026-01-29 15:03:27 - Starting ProjectManagementApiApplication using Java 21.0.9 with PID 1 (/app/app.jar started by root in /app)
+project_management_api  | 2026-01-29 15:03:27 - Running with Spring Boot v3.2.1, Spring v6.1.2
+project_management_api  | 2026-01-29 15:03:27 - The following 1 profile is active: "docker"
+project_management_api  | 2026-01-29 15:03:25 - Multiple Spring Data modules found, entering strict repository configuration mode
+project_management_api  | 2026-01-29 15:03:25 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+project_management_api  | 2026-01-29 15:03:25 - Finished Spring Data repository scanning in 163 ms. Found 7 JPA repository interfaces.
+project_management_api  | 2026-01-29 15:03:25 - Multiple Spring Data modules found, entering strict repository configuration mode
+project_management_api  | 2026-01-29 15:03:25 - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+project_management_api  | 2026-01-29 15:03:25 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.projectmanagement.repository.CommentRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+project_management_api  | 2026-01-29 15:03:25 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.projectmanagement.repository.ProjectRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+project_management_api  | 2026-01-29 15:03:25 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.projectmanagement.repository.RoleRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+project_management_api  | 2026-01-29 15:03:25 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.projectmanagement.repository.TeamRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+project_management_api  | 2026-01-29 15:03:25 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.projectmanagement.repository.TicketRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+project_management_api  | 2026-01-29 15:03:25 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.projectmanagement.repository.TimeLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+project_management_api  | 2026-01-29 15:03:25 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.projectmanagement.repository.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+project_management_api  | 2026-01-29 15:03:25 - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+project_management_api  | 2026-01-29 15:03:26 - Tomcat initialized with port 8080 (http)
+project_management_api  | 2026-01-29 15:03:26 - Starting service [Tomcat]
+project_management_api  | 2026-01-29 15:03:26 - Starting Servlet engine: [Apache Tomcat/10.1.17]
+project_management_api  | 2026-01-29 15:03:26 - Initializing Spring embedded WebApplicationContext
+project_management_api  | 2026-01-29 15:03:26 - Root WebApplicationContext: initialization completed in -504 ms
+project_management_api  | 2026-01-29 15:03:26 - HHH000204: Processing PersistenceUnitInfo [name: default]
+project_management_api  | 2026-01-29 15:03:26 - HHH000412: Hibernate ORM core version 6.4.1.Final
+project_management_api  | 2026-01-29 15:03:26 - HHH000026: Second-level cache disabled
+project_management_api  | 2026-01-29 15:03:27 - No LoadTimeWeaver setup: ignoring JPA class transformer
+project_management_api  | 2026-01-29 15:03:27 - HikariPool-1 - Starting...
+project_management_api  | 2026-01-29 15:03:27 - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@35329a05
+project_management_api  | 2026-01-29 15:03:27 - HikariPool-1 - Start completed.
+project_management_api  | 2026-01-29 15:03:27 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+project_management_api  | 2026-01-29 15:03:28 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+project_management_api  | 2026-01-29 15:03:28 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+project_management_api  | 2026-01-29 15:03:29 - Hibernate is in classpath; If applicable, HQL parser will be used.
+project_management_api  | 2026-01-29 15:03:29 - Filter 'jwtAuthenticationFilter' configured for use
+project_management_api  | 2026-01-29 15:03:31 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3f774d60, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@333ab718, org.springframework.security.web.context.SecurityContextHolderFilter@584f12eb, org.springframework.security.web.header.HeaderWriterFilter@1de78f97, org.springframework.security.web.authentication.logout.LogoutFilter@716cb4c0, com.projectmanagement.security.JwtAuthenticationFilter@1631a614, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@45ec9b22, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@554f6e30, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7fcbed77, org.springframework.security.web.session.SessionManagementFilter@25a2702c, org.springframework.security.web.access.ExceptionTranslationFilter@60a98fa6, org.springframework.security.web.access.intercept.AuthorizationFilter@2b24fcba]
+project_management_api  | 2026-01-29 15:03:31 - Tomcat started on port 8080 (http) with context path '/api'
+project_management_api  | 2026-01-29 15:03:31 - Started ProjectManagementApiApplication in 5.081 seconds (process running for 8.386)
+project_management_api  | 2026-01-29 15:03:31 - Roles already initialized
+project_management_api  | 2026-01-29 15:03:36 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+project_management_api  | 2026-01-29 15:03:36 - Initializing Servlet 'dispatcherServlet'
+project_management_api  | 2026-01-29 15:03:36 - Completed initialization in 1 ms
+project_management_api  | 2026-01-29 15:03:36 - Securing GET /v1/health
+project_management_api  | 2026-01-29 15:03:36 - JwtAuthenticationFilter: processing request to /api/v1/health
+project_management_api  | 2026-01-29 15:03:36 - JwtAuthenticationFilter: no JWT token or invalid token
+project_management_api  | 2026-01-29 15:03:36 - Set SecurityContextHolder to anonymous SecurityContext
+project_management_api  | 2026-01-29 15:03:36 - Secured GET /v1/health
+project_management_api  | 2026-01-29 15:03:36 - Unexpected error
+project_management_api  | org.springframework.web.servlet.resource.NoResourceFoundException: No static resource v1/health.
+project_management_api  | 	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+project_management_api  | 	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+project_management_api  | 	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+project_management_api  | 	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+project_management_api  | 	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+project_management_api  | 	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+project_management_api  | 	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+project_management_api  | 	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+project_management_api  | 	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+project_management_api  | 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+project_management_api  | 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+project_management_api  | 	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+project_management_api  | 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+project_management_api  | 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+project_management_api  | 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+project_management_api  | 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+project_management_api  | 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+project_management_api  | 	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365)
+project_management_api  | 	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+project_management_api  | 	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+project_management_api  | 	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+project_management_api  | 	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131)
+project_management_api  | 	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+project_management_api  | 	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+project_management_api  | 	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+project_management_api  | 	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+project_management_api  | 	at com.projectmanagement.security.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:53)
+project_management_api  | 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+project_management_api  | 	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+project_management_api  | 	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+project_management_api  | 	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+project_management_api  | 	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+project_management_api  | 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+project_management_api  | 	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+project_management_api  | 	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+project_management_api  | 	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+project_management_api  | 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+project_management_api  | 	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+project_management_api  | 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+project_management_api  | 	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+project_management_api  | 	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+project_management_api  | 	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:195)
+project_management_api  | 	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+project_management_api  | 	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+project_management_api  | 	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:225)
+project_management_api  | 	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352)
+project_management_api  | 	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268)
+project_management_api  | 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+project_management_api  | 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+project_management_api  | 	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+project_management_api  | 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+project_management_api  | 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+project_management_api  | 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+project_management_api  | 	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+project_management_api  | 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+project_management_api  | 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+project_management_api  | 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+project_management_api  | 	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+project_management_api  | 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+project_management_api  | 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+project_management_api  | 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+project_management_api  | 	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+project_management_api  | 	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+project_management_api  | 	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+project_management_api  | 	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+project_management_api  | 	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+project_management_api  | 	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+project_management_api  | 	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+project_management_api  | 	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+project_management_api  | 	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+project_management_api  | 	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+project_management_api  | 	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+project_management_api  | 	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+project_management_api  | 	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+project_management_api  | 	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+project_management_api  | 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+project_management_api  | 	at java.base/java.lang.Thread.run(Unknown Source)
+project_management_api  | 2026-01-29 15:04:01 - Securing POST /v1/auth/register
+project_management_api  | 2026-01-29 15:04:01 - JwtAuthenticationFilter: processing request to /api/v1/auth/register
+project_management_api  | 2026-01-29 15:04:01 - JwtAuthenticationFilter: no JWT token or invalid token
+project_management_api  | 2026-01-29 15:04:01 - Set SecurityContextHolder to anonymous SecurityContext
+project_management_api  | 2026-01-29 15:04:01 - Secured POST /v1/auth/register
+project_management_api  | 2026-01-29 15:04:01 - User registered: final_test@example.com
+project_management_api  | 2026-01-29 15:04:27 - Securing GET /v1/auth/health
+project_management_api  | 2026-01-29 15:04:27 - JwtAuthenticationFilter: processing request to /api/v1/auth/health
+project_management_api  | 2026-01-29 15:04:27 - JwtAuthenticationFilter: no JWT token or invalid token
+project_management_api  | 2026-01-29 15:04:27 - Set SecurityContextHolder to anonymous SecurityContext
+project_management_api  | 2026-01-29 15:04:27 - Secured GET /v1/auth/health
+project_management_api  | 2026-01-29 15:05:00 - Securing POST /v1/auth/register
+project_management_api  | 2026-01-29 15:05:00 - JwtAuthenticationFilter: processing request to /api/v1/auth/register
+project_management_api  | 2026-01-29 15:05:00 - JwtAuthenticationFilter: no JWT token or invalid token
+project_management_api  | 2026-01-29 15:05:00 - Set SecurityContextHolder to anonymous SecurityContext
+project_management_api  | 2026-01-29 15:05:00 - Secured POST /v1/auth/register
+project_management_api  | 2026-01-29 15:05:00 - User registered: user@example.com
+project_management_api  | 2026-01-29 15:05:07 - Securing POST /v1/auth/login
+project_management_api  | 2026-01-29 15:05:07 - JwtAuthenticationFilter: processing request to /api/v1/auth/login
+project_management_api  | 2026-01-29 15:05:07 - JwtAuthenticationFilter: no JWT token or invalid token
+project_management_api  | 2026-01-29 15:05:07 - Set SecurityContextHolder to anonymous SecurityContext
+project_management_api  | 2026-01-29 15:05:07 - Secured POST /v1/auth/login
+project_management_api  | 2026-01-29 15:05:08 - Authenticated user
+project_management_api  | 2026-01-29 15:05:08 - User logged in: user@example.com
+project_management_api  | 2026-01-29 15:05:37 - Securing POST /v1/teams
+project_management_api  | 2026-01-29 15:05:37 - JwtAuthenticationFilter: processing request to /api/v1/teams
+project_management_api  | 2026-01-29 15:05:37 - JwtAuthenticationFilter: no JWT token or invalid token
+project_management_api  | 2026-01-29 15:05:37 - Set SecurityContextHolder to anonymous SecurityContext
+project_management_api  | 2026-01-29 15:05:37 - AuthenticationException at /api/v1/teams: Full authentication is required to access this resource
+project_management_api  | 2026-01-29 15:05:55 - Securing POST /v1/teams
+project_management_api  | 2026-01-29 15:05:55 - JwtAuthenticationFilter: processing request to /api/v1/teams
+project_management_api  | 2026-01-29 15:05:55 - Invalid JWT token: io.jsonwebtoken.impl.DefaultJwtParserBuilder.parseClaimsJws(java.lang.String)
+project_management_api  | 2026-01-29 15:05:55 - JwtAuthenticationFilter: no JWT token or invalid token
+project_management_api  | 2026-01-29 15:05:55 - Set SecurityContextHolder to anonymous SecurityContext
+project_management_api  | 2026-01-29 15:05:55 - AuthenticationException at /api/v1/teams: Full authentication is required to access this resource
+project_management_api  | 2026-01-29 15:07:24 - Securing POST /v1/teams
+project_management_api  | 2026-01-29 15:07:24 - JwtAuthenticationFilter: processing request to /api/v1/teams
+project_management_api  | 2026-01-29 15:07:24 - Invalid JWT token: io.jsonwebtoken.impl.DefaultJwtParserBuilder.parseClaimsJws(java.lang.String)
+project_management_api  | 2026-01-29 15:07:24 - JwtAuthenticationFilter: no JWT token or invalid token
+project_management_api  | 2026-01-29 15:07:24 - Set SecurityContextHolder to anonymous SecurityContext
+project_management_api  | 2026-01-29 15:07:24 - AuthenticationException at /api/v1/teams: Full authentication is required to access this resource
+project_management_api  | 2026-01-29 15:07:31 - Securing POST /v1/teams
+project_management_api  | 2026-01-29 15:07:31 - JwtAuthenticationFilter: processing request to /api/v1/teams
+project_management_api  | 2026-01-29 15:07:31 - Invalid JWT token: io.jsonwebtoken.impl.DefaultJwtParserBuilder.parseClaimsJws(java.lang.String)
+project_management_api  | 2026-01-29 15:07:31 - JwtAuthenticationFilter: no JWT token or invalid token
+project_management_api  | 2026-01-29 15:07:31 - Set SecurityContextHolder to anonymous SecurityContext
+project_management_api  | 2026-01-29 15:07:31 - AuthenticationException at /api/v1/teams: Full authentication is required to access this resource

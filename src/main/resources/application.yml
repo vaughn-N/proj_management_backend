@@ -1,0 +1,44 @@
+spring.application.name: project-management-api
+spring.profiles.active: dev
+
+# Server Configuration
+server.port: 8080
+server.servlet.context-path: /api
+server.error.include-message: always
+server.error.include-stacktrace: on_param
+
+# Database Configuration (can be overridden by env vars)
+spring.datasource.url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/project_management}
+spring.datasource.username: ${SPRING_DATASOURCE_USERNAME:postgres}
+spring.datasource.password: ${SPRING_DATASOURCE_PASSWORD:postgres}
+spring.datasource.driver-class-name: ${SPRING_DATASOURCE_DRIVER:org.postgresql.Driver}
+
+# JPA/Hibernate Configuration
+spring.jpa.database-platform: org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.hibernate.ddl-auto: update
+spring.jpa.show-sql: false
+spring.jpa.properties.hibernate.format_sql: true
+spring.jpa.properties.hibernate.generate_statistics: false
+spring.jpa.open-in-view: false
+spring.sql.init.mode: always
+spring.jpa.defer-datasource-initialization: true
+
+# Redis Configuration (can be overridden by env vars)
+spring.data.redis.host: ${SPRING_REDIS_HOST:localhost}
+spring.data.redis.port: ${SPRING_REDIS_PORT:6379}
+spring.data.redis.password: ${SPRING_REDIS_PASSWORD:}
+spring.data.redis.timeout: ${SPRING_REDIS_TIMEOUT:60000ms}
+spring.data.redis.jedis.pool.max-active: ${SPRING_REDIS_MAX_ACTIVE:8}
+spring.data.redis.jedis.pool.max-idle: ${SPRING_REDIS_MAX_IDLE:8}
+
+# JWT Configuration
+app.jwt.secret: your-secret-key-change-this-in-production-with-at-least-32-characters
+app.jwt.expiration: 86400000
+app.jwt.refresh-token-expiration: 604800000
+
+# Logging Configuration
+logging.level.root: INFO
+logging.level.com.projectmanagement: DEBUG
+logging.level.org.springframework.security: DEBUG
+logging.pattern.console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+logging.pattern.file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
